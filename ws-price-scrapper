@@ -1,0 +1,6 @@
+ws-price-scraper/
+  ws_scraper_multi.py
+  requirements.txt
+  .github/
+    workflows/
+      scraper.yml
